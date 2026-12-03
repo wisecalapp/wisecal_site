@@ -57,9 +57,24 @@ h3 { margin: 12px 0 10px; font-size: 16px; font-weight: 700; }
 .feature-card p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--muted); }
 .mission { max-width: 700px; margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .site-footer { border-top: 1px solid var(--border); padding-block: 24px; }
-.footer-content { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.footer-content { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
 .footer-content p { margin: 0; font-size: 13px; color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.footer-link, .back-link { color: var(--muted); font-size: 14px; line-height: 1.5; text-underline-offset: 4px; }
+.footer-link:hover, .back-link:hover { color: #277e0c; }
 .footer-wordmark { font-size: 14px; color: var(--muted); }
+.privacy-main { max-width: 900px; padding-top: 32px; padding-bottom: 64px; }
+.privacy-document { padding: clamp(24px, 5vw, 48px); border-radius: 28px; background: var(--surface); box-shadow: 0 1px 3px #1a1a1c08, 0 8px 24px #1a1a1c08; }
+.privacy-heading { margin-bottom: 36px; }
+.privacy-heading h1 { font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.2; }
+.privacy-meta { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.7; }
+.privacy-section + .privacy-section { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--border); }
+.privacy-section h2 { margin: 0 0 16px; font-size: 1.25rem; line-height: 1.4; }
+.privacy-section p, .privacy-section ul { margin: 0; color: #45444a; font-size: 1rem; line-height: 1.8; overflow-wrap: anywhere; }
+.privacy-section p + p { margin-top: 16px; }
+.privacy-section ul { padding-left: 24px; }
+.privacy-section li + li { margin-top: 10px; }
+.privacy-section a { color: #277e0c; text-underline-offset: 3px; }
 .skip-link { position: absolute; top: 8px; left: 8px; padding: 12px 18px; background: white; color: var(--ink); border-radius: 8px; transform: translateY(-150%); z-index: 10; }
 .skip-link:focus { transform: translateY(0); }
 a:focus-visible { outline: 3px solid #277e0c; outline-offset: 5px; }
@@ -80,6 +95,7 @@ a:focus-visible { outline: 3px solid #277e0c; outline-offset: 5px; }
   .features { grid-template-columns: 1fr; gap: 16px; }
   .feature-card { padding: 24px; }
   .about { padding-bottom: 40px; }
+  .privacy-main { padding-top: 16px; padding-bottom: 40px; }
   h2 { font-size: 28px; }
 }
 @media (max-width: 380px) {
